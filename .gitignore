@@ -1,0 +1,30 @@
+# Python bytecode files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+*.env
+
+# VS Code settings
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (if you don't want to commit large CSVs)
+data/*.csv
+
+# Trained models (optional, if you want to keep them local only)
+src/heart_disease_model.pkl
+src/scaler.pkl
+
+# Logs
+*.log
